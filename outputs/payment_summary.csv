@@ -1,0 +1,5 @@
+payment_type,order_count,payment_records,total_payment_value,avg_installments,value_share_pct
+credit_card,74304,74586,12101094.88,3.5,78.46
+wallet,19191,19191,2769932.58,1.0,17.96
+voucher,3679,5493,343013.19,1.0,2.22
+debit_card,1485,1486,208421.12,1.0,1.35

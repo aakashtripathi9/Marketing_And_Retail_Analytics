@@ -1,0 +1,11 @@
+antecedents,consequents,co_occurrence_count,antecedent_support,consequent_support,support,confidence,lift,leverage,conviction
+bed_bath_table,furniture_decor,6,0.2,0.28,0.12,0.6,2.1429,0.064,1.8
+furniture_decor,bed_bath_table,6,0.28,0.2,0.12,0.4286,2.1429,0.064,1.4
+computers_accessories,housewares,2,0.14,0.14,0.04,0.2857,2.0408,0.0204,1.204
+housewares,computers_accessories,2,0.14,0.14,0.04,0.2857,2.0408,0.0204,1.204
+health_beauty,sports_leisure,2,0.12,0.2,0.04,0.3333,1.6667,0.016,1.2
+sports_leisure,health_beauty,2,0.2,0.12,0.04,0.2,1.6667,0.016,1.1
+housewares,bed_bath_table,2,0.14,0.2,0.04,0.2857,1.4286,0.012,1.12
+bed_bath_table,housewares,2,0.2,0.14,0.04,0.2,1.4286,0.012,1.075
+computers_accessories,garden_tools,2,0.14,0.22,0.04,0.2857,1.2987,0.0092,1.092
+garden_tools,computers_accessories,2,0.22,0.14,0.04,0.1818,1.2987,0.0092,1.0511
